@@ -1,8 +1,11 @@
 from playwright.sync_api import sync_playwright
 import matlab.engine
 import matlab
-
+stock_year = 2
+print(type(stock_year))
 stock_year = input("請輸入查詢年分 (例如 2026): ")
+print(type(stock_year))
+
 if not stock_year.strip():
     print('錯誤，日期不可為空!')
     exit()
